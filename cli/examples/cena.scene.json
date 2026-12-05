@@ -1,0 +1,60 @@
+{
+  "format": "spriteforge.scene",
+  "version": 1,
+  "name": "Jornada no campo",
+  "canvas": {"width": 320, "height": 180},
+  "fps": 12,
+  "loop": true,
+  "pixelated": false,
+  "cast": {
+    "heroi": {
+      "source": "../../public/sprites/cartunesco.sprite",
+      "character": "Personagem Cartunesco",
+      "x": 160,
+      "y": 166
+    }
+  },
+  "background": {
+    "color": "#8ed8ef",
+    "layers": [
+      {
+        "src": "../../demo/assets/cenario_full.png",
+        "fit": "cover",
+        "repeat": true,
+        "parallax": 1,
+        "velocity": {"x": -8, "y": 0}
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": "01-respirar",
+      "duration": 2,
+      "actors": [{"cast": "heroi", "animation": "Idle"}]
+    },
+    {
+      "id": "02-caminhar",
+      "duration": 4,
+      "autoScroll": true,
+      "actors": [
+        {
+          "cast": "heroi",
+          "animation": "Caminhada",
+          "driveBackground": true,
+          "move": {
+            "from": {"x": 122, "y": 166},
+            "to": {"x": 198, "y": 166},
+            "easing": "linear"
+          }
+        }
+      ],
+      "camera": {
+        "from": {"zoom": 1},
+        "to": {"zoom": 1.06},
+        "easing": "ease_in_out"
+      },
+      "transition": {"type": "fade", "duration": 0.35, "easing": "ease_in_out"}
+    }
+  ],
+  "output": {"path": "dist/jornada.mp4", "format": "mp4", "scale": 2}
+}

@@ -1,0 +1,1611 @@
+{
+  "characters": [
+    {
+      "id": "cartunesco",
+      "name": "Personagem Cartunesco",
+      "canvasWidth": 700,
+      "canvasHeight": 1000,
+      "background": {
+        "mode": "solid",
+        "color": "#101018",
+        "showInExport": false
+      },
+      "assets": [
+        {
+          "id": "braco_sup_d",
+          "name": "braco_sup_d",
+          "src": "assets/braco_sup_d.png",
+          "x": 468,
+          "y": 320,
+          "width": 82,
+          "height": 154,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "antebraco_d",
+          "name": "antebraco_d",
+          "src": "assets/antebraco_d.png",
+          "x": 478,
+          "y": 428,
+          "width": 60,
+          "height": 138,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "mao_d",
+          "name": "mao_d",
+          "src": "assets/mao_d.png",
+          "x": 482,
+          "y": 538,
+          "width": 72,
+          "height": 132,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "coxa_d",
+          "name": "coxa_d",
+          "src": "assets/coxa_d.png",
+          "x": 395,
+          "y": 550,
+          "width": 87,
+          "height": 186,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "canela_d",
+          "name": "canela_d",
+          "src": "assets/canela_d.png",
+          "x": 395,
+          "y": 713,
+          "width": 72,
+          "height": 190,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "sapato_d",
+          "name": "sapato_d",
+          "src": "assets/sapato_d.png",
+          "x": 395,
+          "y": 848,
+          "width": 95,
+          "height": 96,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "coxa_e",
+          "name": "coxa_e",
+          "src": "assets/coxa_e.png",
+          "x": 305,
+          "y": 550,
+          "width": 88,
+          "height": 186,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "canela_e",
+          "name": "canela_e",
+          "src": "assets/canela_e.png",
+          "x": 305,
+          "y": 713,
+          "width": 73,
+          "height": 190,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "sapato_e",
+          "name": "sapato_e",
+          "src": "assets/sapato_e.png",
+          "x": 305,
+          "y": 848,
+          "width": 96,
+          "height": 96,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "tronco",
+          "name": "tronco",
+          "src": "assets/tronco.png",
+          "x": 350,
+          "y": 358,
+          "width": 242,
+          "height": 246,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "cabeca",
+          "name": "cabeca",
+          "src": "assets/cabeca.png",
+          "x": 350,
+          "y": 150,
+          "width": 176,
+          "height": 220,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "braco_sup_e",
+          "name": "braco_sup_e",
+          "src": "assets/braco_sup_e.png",
+          "x": 232,
+          "y": 320,
+          "width": 83,
+          "height": 154,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "antebraco_e",
+          "name": "antebraco_e",
+          "src": "assets/antebraco_e.png",
+          "x": 222,
+          "y": 428,
+          "width": 61,
+          "height": 138,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "mao_e",
+          "name": "mao_e",
+          "src": "assets/mao_e.png",
+          "x": 218,
+          "y": 538,
+          "width": 73,
+          "height": 132,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "animations": [
+        {
+          "id": "idle",
+          "name": "Idle",
+          "fps": 8,
+          "loop": true,
+          "frames": [
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468,
+                  "y": 320.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478,
+                  "y": 428.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482,
+                  "y": 538.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 358.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 150.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232,
+                  "y": 320.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222,
+                  "y": 428.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218,
+                  "y": 538.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468,
+                  "y": 322.83,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478,
+                  "y": 430.83,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482,
+                  "y": 540.83,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 360.83,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 153.39,
+                  "rotation": 1.41,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232,
+                  "y": 322.83,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222,
+                  "y": 430.83,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218,
+                  "y": 540.83,
+                  "rotation": 2.12,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468,
+                  "y": 324.0,
+                  "rotation": -3.0,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478,
+                  "y": 432.0,
+                  "rotation": -3.0,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482,
+                  "y": 542.0,
+                  "rotation": -3.0,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 362.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 154.8,
+                  "rotation": 2.0,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232,
+                  "y": 324.0,
+                  "rotation": 3.0,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222,
+                  "y": 432.0,
+                  "rotation": 3.0,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218,
+                  "y": 542.0,
+                  "rotation": 3.0,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468,
+                  "y": 322.83,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478,
+                  "y": 430.83,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482,
+                  "y": 540.83,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 360.83,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 153.39,
+                  "rotation": 1.41,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232,
+                  "y": 322.83,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222,
+                  "y": 430.83,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218,
+                  "y": 540.83,
+                  "rotation": 2.12,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468,
+                  "y": 320.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478,
+                  "y": 428.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482,
+                  "y": 538.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 358.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 150.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232,
+                  "y": 320.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222,
+                  "y": 428.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218,
+                  "y": 538.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468,
+                  "y": 317.17,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478,
+                  "y": 425.17,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482,
+                  "y": 535.17,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 355.17,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 146.61,
+                  "rotation": -1.41,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232,
+                  "y": 317.17,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222,
+                  "y": 425.17,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218,
+                  "y": 535.17,
+                  "rotation": -2.12,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468,
+                  "y": 316.0,
+                  "rotation": 3.0,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478,
+                  "y": 424.0,
+                  "rotation": 3.0,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482,
+                  "y": 534.0,
+                  "rotation": 3.0,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 354.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 145.2,
+                  "rotation": -2.0,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232,
+                  "y": 316.0,
+                  "rotation": -3.0,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222,
+                  "y": 424.0,
+                  "rotation": -3.0,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218,
+                  "y": 534.0,
+                  "rotation": -3.0,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468,
+                  "y": 317.17,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478,
+                  "y": 425.17,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482,
+                  "y": 535.17,
+                  "rotation": 2.12,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305,
+                  "y": 713,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305,
+                  "y": 848,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 355.17,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 146.61,
+                  "rotation": -1.41,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232,
+                  "y": 317.17,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222,
+                  "y": 425.17,
+                  "rotation": -2.12,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218,
+                  "y": 535.17,
+                  "rotation": -2.12,
+                  "opacity": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "caminhada",
+          "name": "Caminhada",
+          "fps": 8,
+          "loop": true,
+          "frames": [
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468.0,
+                  "y": 325.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478.0,
+                  "y": 433.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482.0,
+                  "y": 543.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395.0,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395.0,
+                  "y": 713.0,
+                  "rotation": 11.29,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395.0,
+                  "y": 848.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305.0,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305.0,
+                  "y": 713.0,
+                  "rotation": -11.29,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305.0,
+                  "y": 848.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 363.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 155.5,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232.0,
+                  "y": 325.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222.0,
+                  "y": 433.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218.0,
+                  "y": 543.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 476.49,
+                  "y": 320.0,
+                  "rotation": 14.14,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 492.14,
+                  "y": 428.0,
+                  "rotation": 8.49,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 500.38,
+                  "y": 538.0,
+                  "rotation": 5.66,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 382.27,
+                  "y": 550,
+                  "rotation": -17.68,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 368.13,
+                  "y": 713.0,
+                  "rotation": -3.69,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 359.64,
+                  "y": 848.0,
+                  "rotation": -7.07,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 317.73,
+                  "y": 550,
+                  "rotation": 17.68,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 331.87,
+                  "y": 704.51,
+                  "rotation": 3.69,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 340.36,
+                  "y": 833.86,
+                  "rotation": 7.07,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 358.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 150.0,
+                  "rotation": 1.41,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 223.51,
+                  "y": 320.0,
+                  "rotation": -14.14,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 207.86,
+                  "y": 428.0,
+                  "rotation": -8.49,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 199.62,
+                  "y": 538.0,
+                  "rotation": -5.66,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 480.0,
+                  "y": 315.0,
+                  "rotation": 20.0,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 498.0,
+                  "y": 423.0,
+                  "rotation": 12.0,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 508.0,
+                  "y": 533.0,
+                  "rotation": 8.0,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 377.0,
+                  "y": 550,
+                  "rotation": -25.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 357.0,
+                  "y": 713.0,
+                  "rotation": -16.51,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 345.0,
+                  "y": 848.0,
+                  "rotation": -10.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 323.0,
+                  "y": 550,
+                  "rotation": 25.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 343.0,
+                  "y": 701.0,
+                  "rotation": 16.51,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 355.0,
+                  "y": 828.0,
+                  "rotation": 10.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 353.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 144.5,
+                  "rotation": 2.0,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 220.0,
+                  "y": 315.0,
+                  "rotation": -20.0,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 202.0,
+                  "y": 423.0,
+                  "rotation": -12.0,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 192.0,
+                  "y": 533.0,
+                  "rotation": -8.0,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 476.49,
+                  "y": 320.0,
+                  "rotation": 14.14,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 492.14,
+                  "y": 428.0,
+                  "rotation": 8.49,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 500.38,
+                  "y": 538.0,
+                  "rotation": 5.66,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 382.27,
+                  "y": 550,
+                  "rotation": -17.68,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 368.13,
+                  "y": 713.0,
+                  "rotation": -19.66,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 359.64,
+                  "y": 848.0,
+                  "rotation": -7.07,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 317.73,
+                  "y": 550,
+                  "rotation": 17.68,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 331.87,
+                  "y": 704.51,
+                  "rotation": 19.66,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 340.36,
+                  "y": 833.86,
+                  "rotation": 7.07,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 358.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 150.0,
+                  "rotation": 1.41,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 223.51,
+                  "y": 320.0,
+                  "rotation": -14.14,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 207.86,
+                  "y": 428.0,
+                  "rotation": -8.49,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 199.62,
+                  "y": 538.0,
+                  "rotation": -5.66,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 468.0,
+                  "y": 325.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 478.0,
+                  "y": 433.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 482.0,
+                  "y": 543.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 395.0,
+                  "y": 550,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 395.0,
+                  "y": 713.0,
+                  "rotation": -11.29,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 395.0,
+                  "y": 848.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 305.0,
+                  "y": 550,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 305.0,
+                  "y": 713.0,
+                  "rotation": 11.29,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 305.0,
+                  "y": 848.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 363.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 155.5,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 232.0,
+                  "y": 325.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 222.0,
+                  "y": 433.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 218.0,
+                  "y": 543.0,
+                  "rotation": -0.0,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 459.51,
+                  "y": 320.0,
+                  "rotation": -14.14,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 463.86,
+                  "y": 428.0,
+                  "rotation": -8.49,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 463.62,
+                  "y": 538.0,
+                  "rotation": -5.66,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 407.73,
+                  "y": 550,
+                  "rotation": 17.68,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 421.87,
+                  "y": 704.51,
+                  "rotation": 3.69,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 430.36,
+                  "y": 833.86,
+                  "rotation": 7.07,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 292.27,
+                  "y": 550,
+                  "rotation": -17.68,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 278.13,
+                  "y": 713.0,
+                  "rotation": -3.69,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 269.64,
+                  "y": 848.0,
+                  "rotation": -7.07,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 358.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 150.0,
+                  "rotation": -1.41,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 240.49,
+                  "y": 320.0,
+                  "rotation": 14.14,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 236.14,
+                  "y": 428.0,
+                  "rotation": 8.49,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 236.38,
+                  "y": 538.0,
+                  "rotation": 5.66,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 456.0,
+                  "y": 315.0,
+                  "rotation": -20.0,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 458.0,
+                  "y": 423.0,
+                  "rotation": -12.0,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 456.0,
+                  "y": 533.0,
+                  "rotation": -8.0,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 413.0,
+                  "y": 550,
+                  "rotation": 25.0,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 433.0,
+                  "y": 701.0,
+                  "rotation": 16.51,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 445.0,
+                  "y": 828.0,
+                  "rotation": 10.0,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 287.0,
+                  "y": 550,
+                  "rotation": -25.0,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 267.0,
+                  "y": 713.0,
+                  "rotation": -16.51,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 255.0,
+                  "y": 848.0,
+                  "rotation": -10.0,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 353.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 144.5,
+                  "rotation": -2.0,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 244.0,
+                  "y": 315.0,
+                  "rotation": 20.0,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 242.0,
+                  "y": 423.0,
+                  "rotation": 12.0,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 244.0,
+                  "y": 533.0,
+                  "rotation": 8.0,
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "transforms": {
+                "braco_sup_d": {
+                  "x": 459.51,
+                  "y": 320.0,
+                  "rotation": -14.14,
+                  "opacity": 1
+                },
+                "antebraco_d": {
+                  "x": 463.86,
+                  "y": 428.0,
+                  "rotation": -8.49,
+                  "opacity": 1
+                },
+                "mao_d": {
+                  "x": 463.62,
+                  "y": 538.0,
+                  "rotation": -5.66,
+                  "opacity": 1
+                },
+                "coxa_d": {
+                  "x": 407.73,
+                  "y": 550,
+                  "rotation": 17.68,
+                  "opacity": 1
+                },
+                "canela_d": {
+                  "x": 421.87,
+                  "y": 704.51,
+                  "rotation": 19.66,
+                  "opacity": 1
+                },
+                "sapato_d": {
+                  "x": 430.36,
+                  "y": 833.86,
+                  "rotation": 7.07,
+                  "opacity": 1
+                },
+                "coxa_e": {
+                  "x": 292.27,
+                  "y": 550,
+                  "rotation": -17.68,
+                  "opacity": 1
+                },
+                "canela_e": {
+                  "x": 278.13,
+                  "y": 713.0,
+                  "rotation": -19.66,
+                  "opacity": 1
+                },
+                "sapato_e": {
+                  "x": 269.64,
+                  "y": 848.0,
+                  "rotation": -7.07,
+                  "opacity": 1
+                },
+                "tronco": {
+                  "x": 350,
+                  "y": 358.0,
+                  "rotation": 0.0,
+                  "opacity": 1
+                },
+                "cabeca": {
+                  "x": 350,
+                  "y": 150.0,
+                  "rotation": -1.41,
+                  "opacity": 1
+                },
+                "braco_sup_e": {
+                  "x": 240.49,
+                  "y": 320.0,
+                  "rotation": 14.14,
+                  "opacity": 1
+                },
+                "antebraco_e": {
+                  "x": 236.14,
+                  "y": 428.0,
+                  "rotation": 8.49,
+                  "opacity": 1
+                },
+                "mao_e": {
+                  "x": 236.38,
+                  "y": 538.0,
+                  "rotation": 5.66,
+                  "opacity": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

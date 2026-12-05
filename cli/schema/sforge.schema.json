@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://spriteforge.local/schema/sforge.schema.json",
+  "title": "SpriteForge Project",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "name", "canvas", "fps", "frame_count", "loop", "background", "layers", "export"],
+  "properties": {
+    "version": {"const": 1},
+    "name": {"type": "string", "minLength": 1},
+    "canvas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "height"],
+      "properties": {
+        "width": {"type": "integer", "minimum": 1},
+        "height": {"type": "integer", "minimum": 1}
+      }
+    },
+    "fps": {"type": "integer", "minimum": 1, "maximum": 240},
+    "frame_count": {"type": "integer", "minimum": 1},
+    "loop": {"type": "boolean"},
+    "background": {"$ref": "#/$defs/background"},
+    "layers": {"type": "array", "items": {"$ref": "#/$defs/layer"}},
+    "export": {"$ref": "#/$defs/export"}
+  },
+  "$defs": {
+    "vec2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["x", "y"],
+      "properties": {"x": {"type": "number"}, "y": {"type": "number"}}
+    },
+    "pose": {
+      "type": "object",
+      "required": ["position", "scale", "rotation", "opacity"],
+      "properties": {
+        "position": {"$ref": "#/$defs/vec2"},
+        "scale": {"$ref": "#/$defs/vec2"},
+        "rotation": {"type": "number"},
+        "opacity": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "keyframe": {
+      "unevaluatedProperties": false,
+      "allOf": [
+        {"$ref": "#/$defs/pose"},
+        {
+          "type": "object",
+          "required": ["frame", "easing"],
+          "properties": {
+            "frame": {"type": "integer", "minimum": 0},
+            "easing": {"enum": ["linear", "ease_in", "ease_out", "ease_in_out"]}
+          }
+        }
+      ]
+    },
+    "sway": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enabled", "amplitude", "frequency", "phase", "vertical_phase"],
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "amplitude": {"type": "number", "minimum": 0},
+        "frequency": {"type": "number", "minimum": 0},
+        "phase": {"type": "number"},
+        "vertical_phase": {"type": "number"}
+      }
+    },
+    "layer": {
+      "unevaluatedProperties": false,
+      "allOf": [
+        {"$ref": "#/$defs/pose"},
+        {
+          "type": "object",
+          "required": ["id", "name", "path", "visible", "z_index", "preview_only", "anchor", "sway", "keyframes"],
+          "properties": {
+            "id": {"type": "string", "minLength": 1},
+            "name": {"type": "string", "minLength": 1},
+            "path": {"type": "string", "minLength": 1},
+            "visible": {"type": "boolean"},
+            "z_index": {"type": "integer"},
+            "preview_only": {"type": "boolean"},
+            "anchor": {"$ref": "#/$defs/vec2"},
+            "sway": {"$ref": "#/$defs/sway"},
+            "keyframes": {"type": "array", "items": {"$ref": "#/$defs/keyframe"}}
+          }
+        }
+      ]
+    },
+    "background": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "color", "image", "include_in_export", "checker_size", "fit"],
+      "properties": {
+        "mode": {"enum": ["checker", "solid", "image"]},
+        "color": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$"},
+        "image": {"type": ["string", "null"]},
+        "include_in_export": {"type": "boolean"},
+        "checker_size": {"type": "integer", "minimum": 1},
+        "fit": {"enum": ["cover", "contain", "stretch"]}
+      }
+    },
+    "export": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "output_dir", "name", "padding", "max_atlas_width", "max_atlas_height", "columns"],
+      "properties": {
+        "format": {"enum": ["sheet", "gif", "frames"]},
+        "output_dir": {"type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1},
+        "padding": {"type": "integer", "minimum": 0},
+        "max_atlas_width": {"type": "integer", "minimum": 1},
+        "max_atlas_height": {"type": "integer", "minimum": 1},
+        "columns": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

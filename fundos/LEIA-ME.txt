@@ -1,0 +1,7 @@
+Pasta de fundos
+===============
+Coloque aqui os vídeos de fundo (.mp4; também .webm, .mov, .m4v).
+
+- No editor (aba Animação) o seletor "Fundo" lista os vídeos desta pasta.
+- Na CLI: spriteforge sequence cartunesco --movimentos Idle:2,Caminhada:4 --fundo praia
+  (o nome é o do arquivo sem a extensão). Veja os fundos com: spriteforge fundos

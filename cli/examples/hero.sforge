@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "name": "Herói — idle e flutuação",
+  "canvas": {
+    "width": 96,
+    "height": 96
+  },
+  "fps": 12,
+  "frame_count": 12,
+  "loop": true,
+  "background": {
+    "mode": "image",
+    "color": "#252a34",
+    "image": "assets/background.png",
+    "include_in_export": false,
+    "checker_size": 16,
+    "fit": "cover"
+  },
+  "layers": [
+    {
+      "id": "shadow",
+      "name": "Sombra (preview)",
+      "path": "assets/shadow.png",
+      "visible": true,
+      "z_index": -1,
+      "preview_only": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "position": {
+        "x": 48,
+        "y": 78
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "rotation": 0.0,
+      "opacity": 0.8,
+      "sway": {
+        "enabled": false,
+        "amplitude": 4.0,
+        "frequency": 1.0,
+        "phase": 0.0,
+        "vertical_phase": 0.0
+      },
+      "keyframes": []
+    },
+    {
+      "id": "cape",
+      "name": "Capa",
+      "path": "assets/cape.png",
+      "visible": true,
+      "z_index": 0,
+      "preview_only": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.15
+      },
+      "position": {
+        "x": 43,
+        "y": 52
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "rotation": 0.0,
+      "opacity": 1.0,
+      "sway": {
+        "enabled": true,
+        "amplitude": 4.0,
+        "frequency": 1.0,
+        "phase": 0.0,
+        "vertical_phase": 0.0
+      },
+      "keyframes": [
+        {
+          "frame": 0,
+          "position": {
+            "x": 43,
+            "y": 52
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": 0.0,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        },
+        {
+          "frame": 3,
+          "position": {
+            "x": 43,
+            "y": 52
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": 7.918571535047462,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        },
+        {
+          "frame": 6,
+          "position": {
+            "x": 43,
+            "y": 52
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": -2.253860454731435,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        },
+        {
+          "frame": 9,
+          "position": {
+            "x": 43,
+            "y": 52
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": -7.277055962836146,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        },
+        {
+          "frame": 11,
+          "position": {
+            "x": 43,
+            "y": 52
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": -1.959434878635765e-15,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        }
+      ]
+    },
+    {
+      "id": "hero",
+      "name": "Herói",
+      "path": "assets/hero.png",
+      "visible": true,
+      "z_index": 1,
+      "preview_only": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "position": {
+        "x": 48,
+        "y": 53
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "rotation": 0.0,
+      "opacity": 1.0,
+      "sway": {
+        "enabled": false,
+        "amplitude": 4.0,
+        "frequency": 1.0,
+        "phase": 0.0,
+        "vertical_phase": 0.0
+      },
+      "keyframes": [
+        {
+          "frame": 0,
+          "position": {
+            "x": 48,
+            "y": 53.0
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": 0.0,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        },
+        {
+          "frame": 3,
+          "position": {
+            "x": 48,
+            "y": 43.10178558119067
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": 2.474553604702332,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        },
+        {
+          "frame": 6,
+          "position": {
+            "x": 48,
+            "y": 55.81732556841429
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": -0.7043313921035734,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        },
+        {
+          "frame": 9,
+          "position": {
+            "x": 48,
+            "y": 62.09631995354518
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": -2.2740799883862954,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        },
+        {
+          "frame": 11,
+          "position": {
+            "x": 48,
+            "y": 53.0
+          },
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "rotation": -6.123233995736766e-16,
+          "opacity": 1.0,
+          "easing": "ease_in_out"
+        }
+      ]
+    }
+  ],
+  "export": {
+    "format": "sheet",
+    "output_dir": "dist",
+    "name": "hero",
+    "padding": 2,
+    "max_atlas_width": 512,
+    "max_atlas_height": 512,
+    "columns": 4
+  }
+}

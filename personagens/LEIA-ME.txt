@@ -1,0 +1,7 @@
+Pasta de personagens
+====================
+Cada personagem articulado é um arquivo .sprite nesta pasta.
+
+- O editor (aba Personagens) lista, grava e exclui arquivos daqui (com INICIAR.bat / pnpm dev).
+- Na CLI use só o nome: spriteforge sequence cartunesco --movimentos Idle:2
+- Instalar um arquivo de fora: pnpm sprite install heroi.sprite

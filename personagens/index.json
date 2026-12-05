@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sprites": [
+    {
+      "file": "cartunesco.sprite",
+      "name": "Personagem Cartunesco",
+      "characterId": "char_cartunesco",
+      "assetCount": 14,
+      "bindings": [
+        "torso",
+        "head",
+        "upperArmRight",
+        "lowerArmRight",
+        "handRight",
+        "upperArmLeft",
+        "lowerArmLeft",
+        "handLeft",
+        "upperLegRight",
+        "lowerLegRight",
+        "footRight",
+        "upperLegLeft",
+        "lowerLegLeft",
+        "footLeft"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "fps": 8,
+          "loop": true,
+          "frames": 8
+        },
+        {
+          "name": "Caminhada",
+          "fps": 8,
+          "loop": true,
+          "frames": 8
+        }
+      ]
+    }
+  ]
+}

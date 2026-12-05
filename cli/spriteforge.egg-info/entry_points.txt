@@ -1,0 +1,3 @@
+[console_scripts]
+spriteforge = spriteforge.cli:app
+spriteforge-gui = spriteforge.gui.app:main

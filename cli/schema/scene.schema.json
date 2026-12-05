@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://spriteforge.local/schema/scene.schema.json",
+  "title": "SpriteForge Scene",
+  "type": "object",
+  "required": ["format", "version", "canvas", "fps", "cast", "shots"],
+  "properties": {
+    "format": {"const": "spriteforge.scene"},
+    "version": {"const": 1},
+    "name": {"type": "string", "minLength": 1},
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": {"type": "integer", "minimum": 1},
+        "height": {"type": "integer", "minimum": 1}
+      }
+    },
+    "fps": {"type": "number", "exclusiveMinimum": 0, "maximum": 240},
+    "loop": {"type": "boolean"},
+    "pixelated": {"type": "boolean"},
+    "cast": {
+      "oneOf": [
+        {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/castMember"}},
+        {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/castMember"}}
+      ]
+    },
+    "background": {"$ref": "#/$defs/background"},
+    "backgrounds": {"type": "object", "additionalProperties": {"$ref": "#/$defs/background"}},
+    "shots": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shot"}},
+    "output": {
+      "type": "object",
+      "properties": {
+        "path": {"type": "string"},
+        "format": {"enum": ["mp4", "webm", "apng", "gif", "frames"]},
+        "scale": {"type": "integer", "minimum": 1, "maximum": 16},
+        "flattenColor": {"type": "string"}
+      }
+    }
+  },
+  "$defs": {
+    "point": {
+      "oneOf": [
+        {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}}},
+        {"type": "array", "prefixItems": [{"type": "number"}, {"type": "number"}], "minItems": 2, "maxItems": 2}
+      ]
+    },
+    "castMember": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "id": {"type": "string"},
+        "source": {"type": "string", "minLength": 1},
+        "character": {"type": "string"},
+        "scale": {"type": "number", "exclusiveMinimum": 0},
+        "x": {"type": "number"},
+        "y": {"type": "number"},
+        "anchor": {"$ref": "#/$defs/point"},
+        "opacity": {"type": "number", "minimum": 0, "maximum": 1},
+        "ignoreAssets": {"oneOf": [{"type": "string"}, {"type": "array", "items": {"type": "string"}}]}
+      }
+    },
+    "background": {
+      "oneOf": [
+        {"type": "string"},
+        {"type": "null"},
+        {
+          "type": "object",
+          "properties": {
+            "color": {"type": "string"},
+            "src": {"type": "string"},
+            "image": {"type": "string"},
+            "layers": {"type": "array", "items": {"$ref": "#/$defs/layer"}}
+          }
+        }
+      ]
+    },
+    "layer": {
+      "oneOf": [
+        {"type": "string"},
+        {
+          "type": "object",
+          "required": ["src"],
+          "properties": {
+            "src": {"type": "string", "minLength": 1},
+            "fit": {"enum": ["cover", "contain", "stretch"]},
+            "repeat": {"type": "boolean"},
+            "parallax": {"type": "number"},
+            "velocity": {"$ref": "#/$defs/point"},
+            "offset": {"$ref": "#/$defs/point"},
+            "scale": {"type": "number", "exclusiveMinimum": 0},
+            "opacity": {"type": "number", "minimum": 0, "maximum": 1}
+          }
+        }
+      ]
+    },
+    "actor": {
+      "type": "object",
+      "required": ["cast"],
+      "properties": {
+        "cast": {"type": "string"},
+        "animation": {"type": "string"},
+        "x": {"type": "number"},
+        "y": {"type": "number"},
+        "height": {"type": "number", "exclusiveMinimum": 0},
+        "scale": {"type": "number", "exclusiveMinimum": 0},
+        "anchor": {"$ref": "#/$defs/point"},
+        "rotation": {"type": "number"},
+        "opacity": {"type": "number", "minimum": 0, "maximum": 1},
+        "flip": {"type": "boolean"},
+        "visible": {"type": "boolean"},
+        "z": {"type": "integer"},
+        "driveBackground": {"type": "boolean"},
+        "move": {
+          "type": "object",
+          "properties": {
+            "from": {"$ref": "#/$defs/point"},
+            "to": {"$ref": "#/$defs/point"},
+            "easing": {"enum": ["linear", "ease_in", "ease_out", "ease_in_out"]}
+          }
+        }
+      }
+    },
+    "cameraPose": {
+      "type": "object",
+      "properties": {
+        "x": {"type": "number"},
+        "y": {"type": "number"},
+        "zoom": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "shot": {
+      "type": "object",
+      "required": ["duration", "actors"],
+      "properties": {
+        "id": {"type": "string"},
+        "duration": {"type": "number", "exclusiveMinimum": 0},
+        "background": {"$ref": "#/$defs/background"},
+        "actors": {"type": "array", "items": {"$ref": "#/$defs/actor"}},
+        "scroll": {"$ref": "#/$defs/point"},
+        "autoScroll": {"type": "boolean"},
+        "camera": {
+          "type": "object",
+          "properties": {
+            "from": {"$ref": "#/$defs/cameraPose"},
+            "to": {"$ref": "#/$defs/cameraPose"},
+            "easing": {"enum": ["linear", "ease_in", "ease_out", "ease_in_out"]}
+          }
+        },
+        "transition": {
+          "oneOf": [
+            {"enum": ["cut", "fade"]},
+            {
+              "type": "object",
+              "properties": {
+                "type": {"enum": ["cut", "fade"]},
+                "duration": {"type": "number", "minimum": 0},
+                "easing": {"enum": ["linear", "ease_in", "ease_out", "ease_in_out"]}
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
